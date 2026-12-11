@@ -1,92 +1,135 @@
-# caesar-cipher
-A lightweight Python utility for encrypting and decrypting messages with the Caesar cipher using a custom shift key.
-# caesar-cipher
-A lightweight Python utility for encrypting and decrypting messages with the Caesar cipher using a custom shift key.
-CAESAR CIPHER PROJECT
-=====================
+# Caesar Cipher
 
-A simple command-line program in Python that encrypts and decrypts text
-using the Caesar cipher, a classic substitution technique where each
-letter is shifted by a fixed number of positions in the alphabet.
+A Python-based Caesar Cipher encryption and decryption application with automated unit testing using Python's `unittest` framework.
 
+## Project Overview
 
-FEATURES
---------
-- Encrypt and decrypt text with a key between 1 and 25
-- Preserves uppercase and lowercase letters
-- Leaves spaces, digits, and punctuation unchanged
-- Input validation for the key (rejects non-numbers and out-of-range values)
-- Menu-driven interface that loops until you choose to quit
+The Caesar Cipher is a classical encryption technique in which each letter in a message is shifted by a specified number of positions in the alphabet.
 
+This project allows users to encrypt and decrypt messages using a user-defined key through a simple menu-driven interface.
 
-REQUIREMENTS
-------------
-- Python 3.6 or higher (uses f-strings)
-- No external libraries needed
+## Features
 
+- Encrypt text using a Caesar Cipher.
+- Decrypt encrypted messages.
+- Support for uppercase and lowercase letters.
+- Preserve special characters.
+- Handle large and negative shift values.
+- Validate user-provided encryption keys.
+- Menu-driven interface.
+- Automated unit testing with 17 test cases.
+- HTML-based testing report.
 
-HOW TO RUN
-----------
-    python caesar_cipher.py
+## Project Structure
 
-(Replace caesar_cipher.py with your actual file name.)
+```text
+caesar-cipher/
+│
+├── README.md
+├── g.py
+├── test_g.py
+├── generate_report.py
+├── test-report.html
+└── test-report.txt
+```
 
+## Requirements
 
-USAGE
------
-When the program starts, choose an option:
+- Python 3.x
+- Visual Studio Code (recommended)
 
-    e  -  Encrypt
-    d  -  Decrypt
-    q  -  Quit
+No external Python packages are required.
 
-Then enter a key (1-25) and the text to process.
+## How to Run
 
+Clone the repository:
 
-EXAMPLE SESSION
----------------
-    *****     CAESAR CIPHER PROGRAM     *****
+```bash
+git clone https://github.com/gauravjangra3165/caesar-cipher.git
+```
 
-    SELECT OPTION:
-      e - ENCRYPT
-      d - DECRYPT
-      q - QUIT
+Navigate to the project directory:
 
-    e/d/q: e
+```bash
+cd caesar-cipher
+```
 
-    ENCRYPTION MODE
+Run the application:
 
-    ENTER KEY (1-25): 3
-    ENTER TEXT: Hello, World!
+```bash
+python g.py
+```
 
-    RESULT: Khoor, Zruog!
+## Running Automated Tests
 
+This project uses Python's built-in `unittest` framework.
 
-HOW IT WORKS
-------------
-Each letter is converted to its position in the alphabet (a = 0, b = 1, ...),
-shifted by the key using modular arithmetic (index + key) % 26, and converted
-back to a letter. Decryption applies the same shift in the opposite direction
-(-key). Non-alphabetic characters are passed through as they are.
+Execute all test cases using:
 
+```bash
+python -m unittest -v test_g
+```
 
-PROJECT STRUCTURE
------------------
-    caesar_cipher.py   - Main program
-    README.txt         - Project documentation
+### Testing Results
 
+| Metric | Result |
+|---|---:|
+| Total test cases | 17 |
+| Passed | 17 |
+| Failed | 0 |
+| Overall status | PASS |
 
-FUNCTIONS
----------
-- shift_letter(letter, key)      : shifts a single letter and preserves its case
-- Encrypt(plaintext, key)        : encrypts a full string
-- Decrypt(ciphertext, key)       : decrypts a full string
-- get_key()                      : prompts for and validates the key
-- main()                         : runs the menu loop
+### Test Cases Include
 
+1. Basic encryption
+2. Basic decryption
+3. Uppercase encryption
+4. Mixed-case encryption
+5. Special character handling
+6. Large encryption key
+7. Key value 26
+8. Negative encryption key
+9. Empty string handling
+10. Encryption-decryption round trip
+11. Valid key input
+12. Invalid non-numeric key input
+13. Out-of-range key input
+14. Main menu quit option
+15. Invalid menu option
+16. Main menu encryption
+17. Main menu decryption
 
-POSSIBLE IMPROVEMENTS
----------------------
-- Brute-force mode that tries all 25 keys
-- Reading from and writing to files
-- A GUI using Tkinter
+## Generate HTML Testing Report
+
+Generate the HTML report by running:
+
+```bash
+python generate_report.py
+```
+
+Open `test-report.html` in your browser to view the detailed testing results.
+
+The report displays:
+- Total test cases
+- Passed test cases
+- Failed test cases
+- Individual test case statuses
+- Execution summary
+
+## Technologies Used
+
+- Python
+- Python unittest
+- HTML
+- CSS
+- Git and GitHub
+
+## Author
+
+**Gaurav Jangra**
+
+GitHub: https://github.com/gauravjangra3165
+
+---
+
+*This project demonstrates basic Python programming, encryption and decryption logic, automated software testing, and test report generation.*
