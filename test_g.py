@@ -3,6 +3,7 @@ import unittest
 import g
 
 
+
 class TestCaesarCipher(unittest.TestCase):
 
     # Basic encryption
