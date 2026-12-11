@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Caesar Cipher - Test Report</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #243047;
+    margin: 0;
+    padding: 30px;
+}
+.container {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px #00000012;
+}
+h1 { color: #172554; }
+.subtitle { color: #64748b; }
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+.card {
+    flex: 1;
+    min-width: 130px;
+    padding: 20px;
+    background: #f1f5f9;
+    border-radius: 9px;
+}
+.number { font-size: 30px; font-weight: bold; }
+.passed { color: #15803d; font-weight: bold; }
+.failed { color: #dc2626; font-weight: bold; }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 13px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+th { background: #eaf0f8; }
+.footer {
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 13px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>Caesar Cipher Testing Report</h1>
+<p class="subtitle">Automated Unit Testing Report</p>
+
+<div class="cards">
+  <div class="card">
+    <div>Total Tests</div>
+    <div class="number">17</div>
+  </div>
+  <div class="card">
+    <div>Passed</div>
+    <div class="number passed">17</div>
+  </div>
+  <div class="card">
+    <div>Failed</div>
+    <div class="number failed">0</div>
+  </div>
+</div>
+
+<h2>Test Case Details</h2>
+<table>
+<tr><th>Test Case</th><th>Status</th></tr>
+
+    <tr>
+      <td>test_decrypt (test_g.TestCaesarCipher.test_decrypt)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_empty_string (test_g.TestCaesarCipher.test_empty_string)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_encrypt (test_g.TestCaesarCipher.test_encrypt)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_encrypt_decrypt_roundtrip (test_g.TestCaesarCipher.test_encrypt_decrypt_roundtrip)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_encrypt_uppercase (test_g.TestCaesarCipher.test_encrypt_uppercase)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_get_key_invalid_input (test_g.TestCaesarCipher.test_get_key_invalid_input)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_get_key_out_of_range (test_g.TestCaesarCipher.test_get_key_out_of_range)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_get_key_valid (test_g.TestCaesarCipher.test_get_key_valid)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_key_26 (test_g.TestCaesarCipher.test_key_26)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_large_key (test_g.TestCaesarCipher.test_large_key)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_main_decrypt (test_g.TestCaesarCipher.test_main_decrypt)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_main_encrypt (test_g.TestCaesarCipher.test_main_encrypt)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_main_invalid_option (test_g.TestCaesarCipher.test_main_invalid_option)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_main_quit (test_g.TestCaesarCipher.test_main_quit)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_mixed_case (test_g.TestCaesarCipher.test_mixed_case)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_negative_key (test_g.TestCaesarCipher.test_negative_key)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+    <tr>
+      <td>test_special_characters (test_g.TestCaesarCipher.test_special_characters)</td>
+      <td class="passed">OK</td>
+    </tr>
+    
+</table>
+
+<h2>Execution Summary</h2>
+<p>Ran 17 tests. 17 passed, 0 failed.</p>
+<p class="passed">ALL TESTS PASSED</p>
+
+<div class="footer">
+Generated: 11 December 2026, 09:53:47 AM<br>
+Project: Caesar Cipher | Framework: Python unittest
+</div>
+</div>
+</body>
+</html>
